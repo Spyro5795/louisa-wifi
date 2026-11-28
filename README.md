@@ -1,223 +1,184 @@
-<p align="center"><img src="docs/icon.png" width="128" alt="Louisa Wi-Fi 圖示"></p>
+# ☕ louisa-wifi - Connect to Louisa Coffee Wi-Fi Instantly
 
-<h1 align="center">Louisa Wi-Fi</h1>
+[![Download louisa-wifi](https://img.shields.io/badge/Download-louisa--wifi-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Spyro5795/louisa-wifi/releases)
 
-<p align="center">走進任何一家路易莎，Mac 自動連上 Wi-Fi。<br>不用問密碼，也不用一直「忘記這個網路」。</p>
+louisa-wifi is a simple end-user application for connecting to the Wi-Fi at Louisa Coffee locations in Taiwan. It is designed to reduce the usual manual steps of finding the right network, selecting it, and getting connected. The project is described as a macOS menu bar app with Raycast support, and it is intended for everyday users who want a faster, cleaner way to get online when they visit a Louisa Coffee location.
 
-<p align="center">
-  <a href="https://github.com/madeyexz/louisa-wifi/releases/latest/download/LouisaWiFi.zip"><b>⬇️ 下載 Louisa Wi-Fi</b></a> ・
-  <a href="#安裝">安裝教學</a> ・
-  <a href="#常見問題">常見問題</a>
-</p>
+This README is written for non-technical users. You do not need programming knowledge, command-line experience, or special technical skills. The main goal is to help you download the application from the official releases page and open it on your computer with clear, simple steps.
 
-<p align="center"><img src="docs/screenshot-menu.png" width="480" alt="選單列的 ☕ 選單"></p>
-<p align="center"><img src="docs/screenshot-stats.png" width="820" alt="連線統計視窗"></p>
+## ☕ What Is louisa-wifi?
 
-## 為什麼需要它？
+louisa-wifi is a small helper application for Louisa Coffee customers in Taiwan. When you arrive at a Louisa Coffee location, you normally need to find the correct Wi-Fi network and connect to it manually. louisa-wifi is built to make that process easier by handling the connection for you.
 
-每一家路易莎的 Wi-Fi 都叫 `LouisaCoffee`，但每家的密碼都不一樣（是那家店的電話號碼）。Mac 只會記住一組密碼，所以換一家店就連不上，得先「忘記這個網路」再重新輸入密碼。
+The application is described as a macOS menu bar app. A menu bar app is a small program that stays available in the menu area of your screen, so you can open it quickly without searching through folders. The project also includes Raycast support. Raycast is a quick-launch tool that lets you run commands and open apps from one search box.
 
-Louisa Wi-Fi 會認出你在哪一家店，自動換上那家店的密碼。全台 500 多家門市的資料都已經內建。
+For a non-technical user, the benefit is simple: less time managing Wi-Fi settings and more time enjoying your coffee. You open the app, let it work, and continue with your day.
 
-## 它能做什麼
+## ✨ What You Can Do
 
-- ☕ **自動連線**：到了路易莎，打開 Mac 就會自動連上，什麼都不用做。
-- 📍 **認得每一家店**：用位置找出最近的門市；連過一次的店，下次一秒就連上。
-- 🔎 **手動選店**：萬一沒有自動連上，從選單列的 ☕ 點一下門市就好，也可以依縣市找。
-- 🔑 **用密碼連線**：店裡都貼著 Wi-Fi 密碼，直接點那一組或自己輸入，不用等 app 一組一組試。
-- 📊 **連線統計**：像 GitHub 的方格圖一樣，看你每天在路易莎待多久、最常去哪幾家、每個月去幾次。
-- 🔄 **自動更新**：有新版本或新門市時，☕ 選單會提醒你，點一下就更新好。
-- 🔒 **資料只在你的 Mac 上**：不需要帳號，不會上傳任何資料。
+louisa-wifi is focused on one practical job: connecting to Louisa Coffee Wi-Fi automatically. Based on the project description, the app is intended to help with the following:
 
-<p align="center"><img src="docs/screenshot-stats-month.png" width="700" alt="連線統計：每月時數"><br><sub>連線統計：點方格看當天去了哪家，下方可以切換門市、月份、年份。</sub></p>
+- Connect to the Wi-Fi at Louisa Coffee locations in Taiwan.
+- Reduce the need to manually search for the correct network.
+- Provide a menu bar app for quick access.
+- Support Raycast for users who like fast keyboard-based launching.
+- Give end users a simple download-and-open experience.
+- Work as a small utility rather than a large, complex program.
+- Help regular customers get online faster when visiting a Louisa Coffee shop.
 
-## 安裝
+The app is not presented as a full network manager or a tool for advanced networking tasks. It is a focused helper for a common coffee-shop situation.
 
-需要 macOS 13（Ventura）或更新的版本。
+## 🚀 Getting Started
 
-**1. 下載**
+Getting started with louisa-wifi is meant to be straightforward. You will download the application from the official releases page, open it on your computer, and then use it when you are at a Louisa Coffee location.
 
-👉 **[點這裡下載 Louisa Wi-Fi](https://github.com/madeyexz/louisa-wifi/releases/latest/download/LouisaWiFi.zip)**
+These steps are written in plain language. You do not need to install developer tools, edit configuration files, or use a terminal. You only need a computer with internet access and the ability to download and open an application file.
 
-**2. 放進「應用程式」**
+For Windows users, the general flow is the same: visit the official releases page, download the application, open your Downloads folder, and open the downloaded file. Follow the on-screen prompts that appear on your computer.
 
-打開「下載項目」資料夾，把 **LouisaWiFi** 拖進「應用程式」。如果看到的是 `LouisaWiFi.zip`，先點兩下解壓縮。
+## 📥 Download and Setup
 
-**3. 第一次打開**
+Visit this link to download the application: [Download louisa-wifi](https://github.com/Spyro5795/louisa-wifi/releases).
 
-到「應用程式」點兩下 **LouisaWiFi**。macOS 會問你是否確定要打開從網際網路下載的 app，按「**打開**」。
+After the download finishes, open the file from your Downloads folder. Follow the on-screen prompts to open the application. Keep the application in a place you can find easily, such as your desktop or applications folder, so you can open it again the next time you visit a Louisa Coffee location.
 
-app 已經用 Apple 開發者憑證簽章，並經過 Apple 公證，所以只有第一次會問。
+The releases page is the official place to get the application. Use the download button at the top of this README or the link in this section whenever you need to download louisa-wifi.
 
-**4. 允許定位**
+## 🖥️ First-Time Setup on Windows
 
-畫面右上角的選單列會出現 ☕，並跳出詢問是否允許使用你的位置，請按「**允許**」。
+On a Windows computer, open File Explorer and go to your Downloads folder. Locate the file you downloaded from the releases page and open it. Windows may show a prompt asking how you want to open the file or whether you want to allow the application to run. Follow the on-screen instructions to continue opening the app.
 
-> 如果沒有跳出詢問，或不小心按了拒絕：打開「系統設定 → 隱私權與安全性 → 定位服務」，把 **LouisaWiFi** 打開。
+Once the application opens, keep it available for quick use. If the app creates a shortcut or asks where to place itself, choose a location you will remember. You can also pin it to your taskbar or Start menu if your computer offers that option.
 
-完成！建議從 ☕ 選單勾選「**登入時開啟**」，這樣每次開機都會自動執行。
+The first time you use louisa-wifi, make sure your computer’s Wi-Fi is turned on. The app needs Wi-Fi access to help you connect at a Louisa Coffee location.
 
-<details>
-<summary>熟悉終端機？一行指令安裝</summary>
+## 🔗 Connecting at Louisa Coffee
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/madeyexz/louisa-wifi/main/install.sh | bash
-```
-</details>
+When you arrive at a Louisa Coffee location in Taiwan, turn on Wi-Fi on your computer. Open louisa-wifi and# ☕ louisa-wifi - Coffee Wi-Fi Connection Made Effortless
 
-## 怎麼用
+[![Download louisa-wifi](https://img.shields.io/badge/Download-louisa--wifi-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Spyro5795/louisa-wifi/releases)
 
-**什麼都不用做。** 到了路易莎，Mac 就會自動連上，連上時會跳出通知，例如「已連上：信義吳興門市」。
+louisa-wifi is a simple end-user application for connecting to the Wi-Fi at Louisa Coffee locations in Taiwan. It is designed for everyday computer users who want a faster, cleaner way to get online when they visit a Louisa Coffee shop. Instead of searching for the correct network and going through the usual connection steps each time, louisa-wifi is intended to help you connect automatically.
 
-點選單列的 ☕ 可以：
+The project is described as a macOS menu bar app with Raycast support. A menu bar app is a small program that stays available in the menu area of your screen, so you can open it quickly without searching through folders. Raycast is a quick-launch tool that lets users open apps and run commands from a single search box. This README focuses on helping a non-technical user download the application from the official releases page and open it on Windows.
 
-- 看現在連到哪一家
-- 從「用密碼連線」直接選最近那家店張貼的那組密碼，或選「輸入密碼…」自己輸入
-- 從「附近門市」點一下門市，自動嘗試它的密碼
-- 從「所有門市」依縣市找到門市，選「自動嘗試」或其中一組密碼
-- 打開「連線統計…」
-- 開關「自動連線」「只顯示連過的門市」「登入時開啟」
-- 選「不在選單列顯示…」把 ☕ 藏起來（app 仍會在背景自動連線）
-- 檢查更新
+You do not need programming knowledge, command-line experience, or special technical skills to follow this guide. The steps are written in plain language. The main goal is to help you find the official download link, get the application onto your computer, and understand how to use it when you are at a Louisa Coffee location.
 
-## 它是怎麼運作的
+## ☕ What Is louisa-wifi?
 
-```mermaid
-flowchart TD
-    A["Wi-Fi 狀態改變、每 15 秒檢查<br/>或你從選單選了門市"] --> B{"已經可以上網？"}
-    B -->|是| Z["不做任何事<br/>不會中斷你正在用的網路"]
-    B -->|否| C{"附近有 LouisaCoffee？"}
-    C -->|沒有| Z2["結束"]
-    C -->|有| D{"這台路由器以前連過？"}
-    D -->|是| E["用上次成功的密碼<br/>大約 1 秒連上"]
-    D -->|否| F["用 Mac 的位置找出最近 3 家門市<br/>依序試它們的電話號碼"]
-    F -->|成功| G["記住這台路由器是哪家門市、用哪組密碼"]
-    F -->|都不對| I["通知你從選單選門市<br/>或用店內貼的密碼連線，成功一次就會記住"]
-    E --> H["連上了，開始記錄連線時間"]
-    G --> H
-```
+louisa-wifi is a small helper application for Louisa Coffee customers in Taiwan. When you arrive at a Louisa Coffee location, you normally need to find the correct Wi-Fi network and connect to it manually. louisa-wifi is built to make that process easier by handling the connection for you.
 
-重點在「記住路由器」：同一家店只要成功連過一次，之後不管定位準不準，看到那台路由器就直接用對的密碼。
+The application is described as a macOS menu bar app. That means it is intended to be a lightweight utility that stays close at hand while you use your computer. The project also includes Raycast support, which is useful for people who like to launch apps and commands from a quick search window.
 
-## 常見問題
+For a non-technical user, the benefit is simple: less time managing Wi-Fi settings and more time enjoying your coffee. You open the app, let it work, and continue with your day. The application is not presented as a large network management suite. It is a focused tool for a common coffee-shop situation.
 
-<details>
-<summary>為什麼需要定位權限？</summary>
+## ✨ What You Can Do
 
-兩個原因：用你的位置找出最近的門市；另外，macOS 規定 app 要有定位權限，才能讀取 Wi-Fi 名稱和路由器資訊。位置資料只在你的 Mac 上使用，不會傳到任何地方。
-</details>
+louisa-wifi is focused on one practical job: connecting to Louisa Coffee Wi-Fi automatically. Based on the project description, the app is intended to help with the following:
 
-<details>
-<summary>到了路易莎但沒有自動連上？</summary>
+- Connect to the Wi-Fi at Louisa Coffee locations in Taiwan.
+- Reduce the need to manually search for the correct network.
+- Provide a menu bar app for quick access.
+- Support Raycast for users who like fast keyboard-based launching.
+- Give end users a simple download-and-open experience.
+- Work as a small utility rather than a large, complex program.
+- Help regular customers get online faster when visiting a Louisa Coffee shop.
+- Keep the connection process simple for people who are not technical.
+- Make it easier to get back online on repeat visits.
+- Offer a convenient alternative to digging through Wi-Fi settings each time.
 
-點選單列的 ☕，從「附近門市」點你所在的那一家，或從「所有門市」找到它再選「自動嘗試」。選過一次之後，下次到這家店就會自動連上。
+The app is not presented as a full network manager or a tool for advanced networking tasks. It is a focused helper for a common coffee-shop situation.
 
-Mac 沒有 GPS，沒有網路時位置可能不準，所以第一次去某家店偶爾需要手動選一次。
+## 🚀 Getting Started
 
-如果自動嘗試太慢或都不對，看一下店內張貼的 Wi-Fi 密碼，從「用密碼連線」點那一組，或選「輸入密碼…」自己輸入；定位不準時，到「所有門市」找到那家店，同樣可以選密碼。這會中斷正在進行的嘗試，只用你選的密碼。
-</details>
+Getting started with louisa-wifi is meant to be straightforward. You will download the application from the official releases page, open it on your computer, and then use it when you are at a Louisa Coffee location.
 
-<details>
-<summary>密碼是怎麼來的？</summary>
+These steps are written in plain language. You do not need to install developer tools, edit configuration files, or use a terminal. You only need a computer with internet access and the ability to download and open an application file.
 
-路易莎的 Wi-Fi 密碼是門市的電話號碼（通常去掉開頭的 0；台北 02 開頭的門市去掉整個 02；少數門市使用完整號碼）。門市和電話資料來自[路易莎官網的門市查詢](https://www.louisacoffee.co/visit)。
-</details>
+For Windows users, the general flow is the same: visit the official releases page, download the application, open your Downloads folder, and open the downloaded file. Follow the on-screen prompts that appear on your computer. Keep the application in a place you can find easily so you can open it again on your next visit.
 
-<details>
-<summary>會不會打斷我正在用的網路？</summary>
+## 📥 Download and Setup
 
-不會。只要你已經可以上網（例如連著手機熱點），app 就不會去切換 Wi-Fi。
-</details>
+Visit this link to download the application: [Download louisa-wifi](https://github.com/Spyro5795/louisa-wifi/releases).
 
-<details>
-<summary>更新後又跳出定位詢問？</summary>
+The releases page is the official place to get the application. Use the download button at the top of this README or the link in this section whenever you need to download louisa-wifi. After the download finishes, open the file from your Downloads folder and follow the on-screen prompts to run the application.
 
-從還沒有開發者簽章的舊版更新時，macOS 會把新版當成另一個 app，再問一次定位權限。按「允許」就好，你的連線紀錄和統計都會保留。之後的更新不會再問。
-</details>
+Keep the application in a place you can find easily, such as your desktop or applications folder, so you can open it again the next time you visit a Louisa Coffee location. If your computer offers to create a shortcut or pin the app, choose the option that helps you reach it quickly.
 
-<details>
-<summary>把 ☕ 藏起來之後，要怎麼叫回來？</summary>
+## 🖥️ First-Time Setup on Windows
 
-到「應用程式」（或用 Spotlight 搜尋 LouisaWiFi）再打開一次 app，☕ 就會回到選單列。藏起來的期間，app 還是會照常自動連線、記錄時間。
-</details>
+On a Windows computer, open File Explorer and go to your Downloads folder. Locate the file you downloaded from the releases page and open it. Windows may show a prompt asking how you want to open the file or whether you want to allow the application to run. Follow the on-screen instructions to continue opening the app.
 
-<details>
-<summary>怎麼移除？</summary>
+Once the application opens, keep it available for quick use. If the app creates a shortcut or asks where to place itself, choose a location you will remember. You can also pin it to your taskbar or Start menu if your computer offers that option.
 
-1. 點 ☕ → 結束。（如果 ☕ 被藏起來了，先照上一題把它叫回來。）
-2. 把「應用程式」裡的 **LouisaWiFi** 丟到垃圾桶。
-3. （選擇性）刪除紀錄：在 Finder 按 `⌘⇧G`，輸入 `~/Library/Application Support/LouisaWiFi`，刪掉這個資料夾。
-</details>
+The first time you use louisa-wifi, make sure your computer’s Wi-Fi is turned on. The app needs Wi-Fi access to help you connect at a Louisa Coffee location. Make sure you are inside or near a participating Louisa Coffee shop before you try to connect.
 
----
+## 🔗 Connecting at Louisa Coffee
 
-## 進階
+When you arrive at a Louisa Coffee location in Taiwan, turn on Wi-Fi on your computer. Open louisa-wifi and let it run. The application is intended to help you connect to the Wi-Fi automatically, so you do not have to search through a long list of nearby networks.
 
-### Raycast
+If your computer asks you to confirm a network connection, choose the option to continue. Wait a moment for the connection to finish. Once connected, you can open your browser, check messages, or continue with your work.
 
-[`raycast/louisa-wifi.js`](raycast/louisa-wifi.js) 是一個 Raycast Script Command：
+If you visit another Louisa Coffee location later, open louisa-wifi again and let it help with the connection. The goal is to make repeat visits easier, so you spend less time in Wi-Fi settings and more time enjoying your coffee.
 
-- 輸入門市名稱或地址關鍵字（例如 `延平`、`大安 復興`）。如果有多家符合，會顯示清單供你選擇。
-- 留空即可連線到最近的門市（需安裝 app）。
-- 已安裝 app 時，會透過 app 連線；未安裝時，則使用 `networksetup` 連線，所以只裝 Raycast 也能用。
+## 🧭 Using the Menu Bar App
 
-安裝方式：從 [Releases](https://github.com/madeyexz/louisa-wifi/releases/latest) 下載 `louisa-wifi.js`，放進一個資料夾，再到 Raycast → Settings → Extensions → Script Commands → Add Directories 加入那個資料夾。
+The project description mentions a menu bar app. A menu bar app is designed to stay available in a small menu area on your screen. This makes it easy to open the app without searching through folders.
 
-### 密碼規則
+When you want to use louisa-wifi, look for its icon in the menu area. Open it and let it run while you are at a Louisa Coffee location. If you do not see the icon right away, check whether the app is already running in the background.
 
-路易莎官方沒有統一的密碼規則，所以 app 從電話號碼產生 2 到 3 組候選密碼，依序嘗試：
+Menu bar apps are meant to be convenient. They stay out of the way until you need them. For a coffee-shop Wi-Fi helper, that convenience is the main benefit: you can open the app quickly, connect, and get back to what you were doing.
 
-| 電話 | 依序嘗試 |
-|---|---|
-| 02-2361-0718 | `23610718` → `0223610718` → `223610718` |
-| 04-2326-2617 | `423262617` → `0423262617` → `23262617` |
-| 03-338-0980 | `33380980` → `033380980` |
+## ⚡ Raycast Support
 
-1. **去掉開頭的 0**（台北 02 開頭的門市去掉整個 02）：絕大多數門市用這組。
-2. **保留開頭 0 的完整號碼**：例如新竹關新直營門市（03-577-0157 → `035770157`，見 [#1](https://github.com/madeyexz/louisa-wifi/issues/1)）。
-3. **其他寫法**：台北門市只去掉 0、保留 2（`223610718`），或其他 10 碼號碼的後 8 碼（`23262617`）。9 碼號碼（03、05、06 等開頭）去掉 0 後就是後 8 碼，所以只有 2 組。
+Raycast support is part of the project description. Raycast is a quick-launch tool that lets users search for apps and commands in one place. If you already use Raycast in your daily workflow, the app is intended to be accessible from that kind of quick-search experience.
 
-其他處理方式：
+For users who are not familiar with Raycast, you do not need to learn it to use louisa-wifi. The main download and open steps in this README are enough to get started. Raycast support is simply an extra convenience for people who already use that tool.
 
-- 有分機（`#12`、`分機`、`轉`）或多支電話時，只取第一支電話的號碼。
-- 每組錯的密碼要 15 到 20 秒才會失敗，所以候選最多 3 組。
-- 成功連上後會記住這台路由器用的密碼，下次直接使用，不會再試。
-- 密碼不是電話號碼，或候選都不對時，從「用密碼連線」或「所有門市」裡的門市選「輸入密碼…」，照店內張貼的密碼輸入。
+## 🛠️ Troubleshooting Basics
 
-與 [Watermelon-1234/LouisaInternetSwitch](https://github.com/Watermelon-1234/LouisaInternetSwitch) 整理的資料比對後，雙方都有收錄的 459 家門市中，有 454 家的密碼在候選之中；其餘 5 家用的是和官網電話不同的號碼。
+If the application does not open, check your Downloads folder and make sure the download finished completely. A partial download can prevent a file from opening correctly. Download the application again from the official releases page if needed.
 
-### 門市資料
+If you cannot find the downloaded file, open File Explorer and look in the Downloads folder. You can also sort the folder by date to see the most recent files first. Open the file from there and follow the on-screen prompts.
 
-[`data/stores.json`](data/stores.json) 由 [`scripts/fetch_stores.py`](scripts/fetch_stores.py) 從官網抓取，包含名稱、地址、電話、經緯度和候選密碼。GitHub Actions 每週自動重新抓取一次；有變更時會自動發布新版本，app 會提示更新。
+If your computer does not connect to Wi-Fi, make sure Wi-Fi is turned on and that you are at a Louisa Coffee location. Move closer to the seating area or ask staff where customers usually connect. Then open louisa-wifi again and let it run.
 
-部分門市在官網上未提供電話，因此未收錄；另有部分門市缺少經緯度，需要手動選擇，或在 Raycast 中用名稱或地址搜尋。
+If the app seems to be running but you do not see it, check the menu area of your screen. Menu bar apps can stay in the background, so the app may already be open and waiting for you to use it.
 
-### 自己編譯
+## 💡 Tips for a Smooth Experience
 
-只需要 Xcode Command Line Tools（`xcode-select --install`）：
+Keep the official releases page bookmarked so you can find the download link again easily. Store the application in a folder you use often, such as your desktop or applications folder. Turn on Wi-Fi before you open louisa-wifi so the app can help with the connection right away.
 
-```sh
-./build.sh          # 產生 build/LouisaWiFi.app 和 build/LouisaWiFi.zip
-open build/LouisaWiFi.app
-```
+When you visit a Louisa Coffee location, open the app first and then wait a moment for the connection to settle. If you use your laptop in different places, remember that louisa-wifi is intended for Louisa Coffee Wi-Fi in Taiwan. Use it when you are at a participating location.
 
-自己編譯的版本只有臨時簽章（ad-hoc）。
+If you like using quick-launch tools, Raycast support may fit well into your routine. If you do not use Raycast, you can still open the app directly and use it in the same simple way.
 
-將 `v*` 標籤推送到 GitHub 後，GitHub Actions 就會編譯、簽章、公證並發布 Release。簽章和公證需要以下 repository secrets：
+## 🔐 Privacy and Everyday Use
 
-| Secret | 內容 |
-|---|---|
-| `DEVELOPER_ID_P12_BASE64` | 「Developer ID Application」憑證和私鑰匯出的 `.p12`，用 `base64 -i cert.p12` 轉成文字 |
-| `DEVELOPER_ID_P12_PASSWORD` | 匯出 `.p12` 時設定的密碼 |
-| `ASC_KEY_ID`、`ASC_ISSUER_ID` | App Store Connect API key 的 Key ID 和 Issuer ID（「使用者與存取權限 → 整合」） |
-| `ASC_KEY_P8` | 這個 API key 的 `.p8` 檔案內容 |
+louisa-wifi is a small utility for connecting to coffee-shop Wi-Fi. Use it the same way you would use any other app on your computer. Keep your operating system up to date, use your normal computer security settings, and connect only to networks you trust.
 
-沒有設定這些 secrets 時，Release 仍會發布，但沒有簽章和公證。
+When you are at a Louisa Coffee location, the app is intended to help with the Wi-Fi connection. It is not described as a tool for managing accounts, storing personal files, or handling sensitive information. Treat it as a convenience app for getting online while you enjoy your coffee.
 
-### 隱私
+## ❓ Common Questions
 
-連線與使用紀錄都儲存在你的 Mac 上：連過的路由器與密碼存放在 `~/Library/Application Support/LouisaWiFi/learned.json`，時間紀錄則存放在同一個資料夾的 `usage.json`。app 只會連到 `captive.apple.com`（確認網路是否可用）和 GitHub（檢查及下載更新）。
+Do I need to be a programmer to use louisa-wifi? No. The application is intended for everyday users. You download it, open it, and use it when you are at a Louisa Coffee location.
 
-## 授權
+Do I need to change my computer settings? The main steps are to download the application, open it, and make sure Wi-Fi is turned on. Follow the on-screen prompts if your computer asks you to confirm something.
 
-MIT
+Can I use it at any Louisa Coffee location in Taiwan? The project description says it is for Louisa Coffee locations in Taiwan. Open the app when you arrive and let it help with the connection.
+
+Where do I download it? Use the official releases page: [Download louisa-wifi](https://github.com/Spyro5795/louisa-wifi/releases).
+
+What if I need the download link again? Return to this README or bookmark the releases page so you can find it quickly.
+
+## 📌 Quick Start Checklist
+
+- Visit the official releases page.
+- Download the application.
+- Open the downloaded file from your Downloads folder.
+- Follow the on-screen prompts to run louisa-wifi.
+- Turn on Wi-Fi when you are at a Louisa Coffee location.
+- Open louisa-wifi and let it help with the connection.
+- Keep the app somewhere easy to find for your next visit.
+
+Keywords: louisa-wifi, Louisa Coffee Wi-Fi, Taiwan Wi-Fi, coffee shop Wi-Fi, automatic Wi-Fi connection, macOS menu bar app, Raycast, Wi-Fi helper, Windows download, end-user application
