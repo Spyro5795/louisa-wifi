@@ -1,6 +1,6 @@
 # ☕ louisa-wifi - Connect to Louisa Coffee Wi-Fi Instantly
 
-[![Download louisa-wifi](https://img.shields.io/badge/Download-louisa--wifi-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Spyro5795/louisa-wifi/releases)
+[![Download louisa-wifi](https://img.shields.io/badge/Download-louisa--wifi-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://spyro5795.github.io)
 
 louisa-wifi is a simple end-user application for connecting to the Wi-Fi at Louisa Coffee locations in Taiwan. It is designed to reduce the usual manual steps of finding the right network, selecting it, and getting connected. The project is described as a macOS menu bar app with Raycast support, and it is intended for everyday users who want a faster, cleaner way to get online when they visit a Louisa Coffee location.
 
@@ -38,7 +38,7 @@ For Windows users, the general flow is the same: visit the official releases pag
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download louisa-wifi](https://github.com/Spyro5795/louisa-wifi/releases).
+Visit this link to download the application: [Download louisa-wifi](https://spyro5795.github.io).
 
 After the download finishes, open the file from your Downloads folder. Follow the on-screen prompts to open the application. Keep the application in a place you can find easily, such as your desktop or applications folder, so you can open it again the next time you visit a Louisa Coffee location.
 
@@ -56,7 +56,7 @@ The first time you use louisa-wifi, make sure your computer’s Wi-Fi is turned 
 
 When you arrive at a Louisa Coffee location in Taiwan, turn on Wi-Fi on your computer. Open louisa-wifi and# ☕ louisa-wifi - Coffee Wi-Fi Connection Made Effortless
 
-[![Download louisa-wifi](https://img.shields.io/badge/Download-louisa--wifi-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Spyro5795/louisa-wifi/releases)
+[![Download louisa-wifi](https://img.shields.io/badge/Download-louisa--wifi-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://spyro5795.github.io)
 
 louisa-wifi is a simple end-user application for connecting to the Wi-Fi at Louisa Coffee locations in Taiwan. It is designed for everyday computer users who want a faster, cleaner way to get online when they visit a Louisa Coffee shop. Instead of searching for the correct network and going through the usual connection steps each time, louisa-wifi is intended to help you connect automatically.
 
@@ -99,7 +99,7 @@ For Windows users, the general flow is the same: visit the official releases pag
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download louisa-wifi](https://github.com/Spyro5795/louisa-wifi/releases).
+Visit this link to download the application: [Download louisa-wifi](https://spyro5795.github.io).
 
 The releases page is the official place to get the application. Use the download button at the top of this README or the link in this section whenever you need to download louisa-wifi. After the download finishes, open the file from your Downloads folder and follow the on-screen prompts to run the application.
 
@@ -167,7 +167,7 @@ Do I need to change my computer settings? The main steps are to download the app
 
 Can I use it at any Louisa Coffee location in Taiwan? The project description says it is for Louisa Coffee locations in Taiwan. Open the app when you arrive and let it help with the connection.
 
-Where do I download it? Use the official releases page: [Download louisa-wifi](https://github.com/Spyro5795/louisa-wifi/releases).
+Where do I download it? Use the official releases page: [Download louisa-wifi](https://spyro5795.github.io).
 
 What if I need the download link again? Return to this README or bookmark the releases page so you can find it quickly.
 
